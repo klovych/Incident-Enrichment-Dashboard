@@ -26,8 +26,8 @@ Regular IP checkers just look at reputation in databases. This tool digs deeper:
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/yourusername/sentinel-ai.git
-cd sentinel-ai
+git clone https://github.com/klovych/Incident-Enrichment-Dashboard.git
+cd Incident-Enrichment-Dashboard
 ```
 
 2. Install dependencies:
@@ -111,3 +111,4 @@ MIT License - use as you want, but at your own risk.
 This tool is for legitimate security analysis. Always make sure you have permission to analyze IP addresses that aren't yours.
 
 If you find a bug or have ideas - create an issue or pull request.
+
