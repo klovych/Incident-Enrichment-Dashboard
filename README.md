@@ -78,6 +78,9 @@ Opens in browser at `http://localhost:8501`
 - `1.1.1.1` (Cloudflare DNS) - low risk
 - Any public web server - will show port scan results
 
+<img width="1513" height="684" alt="image" src="https://github.com/user-attachments/assets/97c8f9d6-7077-438a-93cf-64e8e1eb5c3c" />
+
+
 ## Tech stack
 
 - Python 3.8+
@@ -111,4 +114,5 @@ MIT License - use as you want, but at your own risk.
 This tool is for legitimate security analysis. Always make sure you have permission to analyze IP addresses that aren't yours.
 
 If you find a bug or have ideas - create an issue or pull request.
+
 
